@@ -1,0 +1,32 @@
+#!/bin/bash
+# Скачує фото з Google Photos у папку img/. Запускати з кореня сайту: bash download-photos.sh
+# Сайт спершу шукає фото в img/, а якщо файлу немає — бере його з Google Photos.
+cd "$(dirname "$0")"; mkdir -p img
+while read f u; do
+  curl -sfL "$u=w1600" -o "$f" && echo "ok  $f" || echo "ПОМИЛКА  $f"
+done <<'LIST'
+img/portrait.jpg https://lh3.googleusercontent.com/pw/AP1GczMC0VTv_JhctXrsWA0OlkhfSVm3qltbshBaj9If6U1uwdW1J_qCGdZDBm0K-V_ttHkruKetNBfqiVIfHdCRX2k9jLK5FE8osUNQPsEOvVbf-zcXyOJ5
+img/nail1.jpg https://lh3.googleusercontent.com/pw/AP1GczPoZUrwxzAZP4ida201dlxGfbTlJpZ26AxStFTv6lat4H6iiMZrGSGL6eFLr9Fp_7k3uDAfNcPUKtjf9SynbgfGZzI5-dTeerIfq1qngXfhkxgtf9Nr
+img/tutor.jpg https://lh3.googleusercontent.com/pw/AP1GczMr0PHG7IGECu1lwLUICYTS7dRZb1CyOPuxBdviKCZ9_fGhrkhT_aVzB2r058IvFVKpyAL2SoHR69ASS6JTCwpib1NClHnaH2dGtHgJrXh4ZjdzehAN
+img/work-01.jpg https://lh3.googleusercontent.com/pw/AP1GczOuxvPWz9R6PSejR9bGbSELapwatnv0VeYMK7CWIIa4SKu3ocUuBz0umZ0PnAP1b73QtTR8uy5vYIVnMqzE6kizYlAVoSF9xRKwDE-22L_lcDwz3cGc
+img/work-02.jpg https://lh3.googleusercontent.com/pw/AP1GczMJh1MTpAXvELjCmhpG6ir83XMpzX0bC4cYBN5Hi6NQl24czSgQ-EFIE6CCiPyomkWUxNzhfGzsfyWQFsgFX9Mx_DxBM8SBxPHTaS3JA302enTTmGCP
+img/work-03.jpg https://lh3.googleusercontent.com/pw/AP1GczP0pq7IQFxWRRpa1p3ZbNF0nbGzlZ5XsEA4Cu26gttixcrnq9sEaNv27BHDUeSDx7UB8dzamlmFleUc8B8vABpqJ9bDN8V2hR_7ta0nXOwGSGfZUiKk
+img/work-04.jpg https://lh3.googleusercontent.com/pw/AP1GczPWS6a9pdaEqc5sFw12UFJRrRJFIoM5Qbz6mJ-HMCn9UHlH2_o469sF2KMji2wrJNq0WeQu2yuAYuYTcfNYLlmFEQknoU214Q6m_ppCYSWPjdtvpwh6
+img/work-05.jpg https://lh3.googleusercontent.com/pw/AP1GczMvxllB1sW8f44r3ZturUi8Ono9_K-wA0Po97WD_fi8NpqKt2zBCp79-BjJ1nvaZqHXNrs9vmfVh_dWug0ZOKl68Fjx81PzxYfyBPGBYrxssu73vRlQ
+img/work-06.jpg https://lh3.googleusercontent.com/pw/AP1GczMPSV7LU7s58walnUpGZCBllCvEB8dgq_WQcfBqqWlXCfUXUYyk-lfcakaZQXTxk0wGdcF-NYXrpWxw0fvWQ1cOepUIsP6Ug6drqPx5-QZ7hTWHIFby
+img/work-07.jpg https://lh3.googleusercontent.com/pw/AP1GczPkKm0M4yGCw0DsHyr43sBeS8OA0oTSbt3bAzk2xzgpL68FY8gXUJPZR_GQ8rAcJNCmabW5t5lm9L1vv14e_cTpWnXxDDH_wIsJ3QbOJi2SJsTUCL5s
+img/work-08.jpg https://lh3.googleusercontent.com/pw/AP1GczOEszPPC9TQbXGqWOzRQ8VAU8qGZMz2MNf6y81ekJwlqTENy1E7sLgpdsEckxeOVNrRKLyIpJkMhPnGj7APtsT7ENYnl19owgXcetrNkq1p23yrzA4X
+img/work-09.jpg https://lh3.googleusercontent.com/pw/AP1GczNLcIGW569vhQjPzUE8vVy1TG2FLkgdWSacDK78TB0F-hL3WCSYnU53Z46qQE-WI9_v1fyzkDvBJNDrkelBQy9yGh5bvu5cbodt3u8W4BKu1ISXdJie
+img/work-10.jpg https://lh3.googleusercontent.com/pw/AP1GczPOLWjr6MalZZxIk2UhltwufM7BlvkhDKZrwtK55z5PY6IWUVi6ToyV3Wye2R0YampltkYzyE8bdmpBlldaxspSB7C5lmDwJ7MkXwLhaLRn-xu8lesn
+img/work-11.jpg https://lh3.googleusercontent.com/pw/AP1GczMU3JSKmABgAq1KLQjxBmcj_hRiXTI25paTiaWHzRQS0eKZ0Dc7Y8YPjluZ4aZFAJAfEib87x0J_AHCfyyYdeNQGo99jUWNnWqQarUfursd9R8kzK1Q
+img/work-12.jpg https://lh3.googleusercontent.com/pw/AP1GczOk0PjSndL5HHeCN1JWY90vsKvTb_eMhHX-d-dixGoo2Z_FUuAOCPBfKLx_Q8aGcwek5qE5EqtaEjq-4wp-KZ8-HLVbi7p6FW04JimQOUtmUqb312yy
+img/work-13.jpg https://lh3.googleusercontent.com/pw/AP1GczO0YEiUbz9Hlsuy_zs8ozSCba0C92vr_mft-LA-psFtR3B9g_Wcczhl0rrAXhCzLfgOzVnsDBs1wRbQyfABOjkAkb0AJlJaFKm-V3qGBnr7dCzKALCV
+img/work-14.jpg https://lh3.googleusercontent.com/pw/AP1GczOcInTCRm2dzfCIHDPkNIU2flmHB06L1SRo_7keu59CZrCHpMjJfu7SY4xky65bmJbRPmkWnw_xwrugC7uCtHK4nziditP1n2KWgA712PmXZA6sBli9
+img/work-15.jpg https://lh3.googleusercontent.com/pw/AP1GczO8fDxHYB-WP9ocoEpEVcbvKgc4qQWvzvbvjdAxqqaW1xLAMJUyeVWDXiPkjTCd1W9MsE915vGPooLxVGJS3cx6q777k8Wd3muFMqoQILXEkwXve6L_
+img/work-16.jpg https://lh3.googleusercontent.com/pw/AP1GczPk-qnraa8OA9lUeK0amM3Pxxog02lagBy7bVl2E_-UZbe08hxPvHfZjHEj_ZvWzqm5RXODC9Vh0W6ne1tiQzCyMYFvxTiA9kaGZoIKcVDciPe9-WMd
+img/work-17.jpg https://lh3.googleusercontent.com/pw/AP1GczOnnqKjfm2ERrdCagYvUh6jeGS1jS_xAy-t4dDFL6Q4OH_nRzUM1mQgsyNV72YsAtUmlZSTCPg7BqhQ6go4g_wzxxHkZScfXGCJGz2CPxSTToczjAxX
+img/work-18.jpg https://lh3.googleusercontent.com/pw/AP1GczMMccyw1XzWvhgsqY0ALZ4HJHrnZy2Dv5QgET8zGvYRdLvPv-Qi1bmUQssxmOE_iOspEhpeJkXiw4Bcezu1BxciXPtb-1cPJpDwo-mVKOaGN7r5Vno1
+img/work-19.jpg https://lh3.googleusercontent.com/pw/AP1GczOO86jG6HolJm36CzC8MLhsWOM4QwIkNOHd2w0bgEG3lRKCJVwaQ5TTLSRpow-D1t8TxTZcbDGEYBAbFrhHKyg4Lf6t87hwB3SDnXg1f8dTEsgFY-xC
+img/work-20.jpg https://lh3.googleusercontent.com/pw/AP1GczOGVP2CuLlAZkLmiw_336kVQ5K1QFyE8ik5QRquIP9FaHhTd5fc6jYdoyVz7CHZhLbwyKVjLthGb9TdIvfaySXqVOL-noS2iRPnEh-4_oCSeXVwhcRf
+LIST
+echo Готово
