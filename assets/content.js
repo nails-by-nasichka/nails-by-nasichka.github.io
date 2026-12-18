@@ -248,10 +248,20 @@ window.SITE = {
     const t = e.target;
     if (t.tagName === "IMG" && t.dataset.fb && t.src !== t.dataset.fb) t.src = t.dataset.fb;
   }, true);
-  let lang = "pl", cat = "mani";
-  try { lang = localStorage.getItem("lang") || (navigator.language || "pl").slice(0, 2); } catch (e) {}
-  if (lang === "uk" || lang === "ru") lang = "ua";
-  if (!S.t[lang]) lang = "pl";
+  // Кожна мова має свою сторінку: / (pl), /ua/, /en/. Мову сторінки задає <html data-page>.
+  const PAGES = { pl: "", ua: "ua/", en: "en/" };
+  const page = document.documentElement.dataset.page || "pl";
+  let lang = S.t[page] ? page : "pl", cat = "mani";
+  let saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  // Тільки з головної: повернути людину на мову, яку вона обрала раніше,
+  // або вперше відправити україномовний браузер на /ua/. Боти (без збереженого вибору,
+  // з англійським браузером) залишаються на польській.
+  if (page === "pl") {
+    const nav = (navigator.language || "").slice(0, 2);
+    const want = saved || ((nav === "uk" || nav === "ru") ? "ua" : null);
+    if (want && want !== "pl" && S.t[want]) location.replace(new URL(PAGES[want], base).href + location.hash);
+  }
 
   function get(obj, path) { return path.split(".").reduce((o, k) => o && o[k], obj); }
 
@@ -310,7 +320,10 @@ window.SITE = {
 
   document.addEventListener("click", e => {
     const l = e.target.closest("[data-lang]");
-    if (l) { lang = l.dataset.lang; try { localStorage.setItem("lang", lang); } catch (x) {} render(); }
+    if (l) {
+      try { localStorage.setItem("lang", l.dataset.lang); } catch (x) {}
+      if (l.dataset.lang !== page) location.href = new URL(PAGES[l.dataset.lang], base).href + location.hash;
+    }
     const c = e.target.closest("[data-cat]");
     if (c) { cat = c.dataset.cat; renderServices(); }
     const p = e.target.closest("[data-scroll]");
