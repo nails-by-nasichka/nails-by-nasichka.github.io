@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nails-by-nasichka.github.io/sitemap.xml
