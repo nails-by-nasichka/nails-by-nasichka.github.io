@@ -31,10 +31,8 @@ window.SITE = {
       "https://lh3.googleusercontent.com/pw/AP1GczO0YEiUbz9Hlsuy_zs8ozSCba0C92vr_mft-LA-psFtR3B9g_Wcczhl0rrAXhCzLfgOzVnsDBs1wRbQyfABOjkAkb0AJlJaFKm-V3qGBnr7dCzKALCV",
       "https://lh3.googleusercontent.com/pw/AP1GczOcInTCRm2dzfCIHDPkNIU2flmHB06L1SRo_7keu59CZrCHpMjJfu7SY4xky65bmJbRPmkWnw_xwrugC7uCtHK4nziditP1n2KWgA712PmXZA6sBli9",
       "https://lh3.googleusercontent.com/pw/AP1GczO8fDxHYB-WP9ocoEpEVcbvKgc4qQWvzvbvjdAxqqaW1xLAMJUyeVWDXiPkjTCd1W9MsE915vGPooLxVGJS3cx6q777k8Wd3muFMqoQILXEkwXve6L_",
-      "https://lh3.googleusercontent.com/pw/AP1GczPk-qnraa8OA9lUeK0amM3Pxxog02lagBy7bVl2E_-UZbe08hxPvHfZjHEj_ZvWzqm5RXODC9Vh0W6ne1tiQzCyMYFvxTiA9kaGZoIKcVDciPe9-WMd",
       "https://lh3.googleusercontent.com/pw/AP1GczOnnqKjfm2ERrdCagYvUh6jeGS1jS_xAy-t4dDFL6Q4OH_nRzUM1mQgsyNV72YsAtUmlZSTCPg7BqhQ6go4g_wzxxHkZScfXGCJGz2CPxSTToczjAxX",
       "https://lh3.googleusercontent.com/pw/AP1GczMMccyw1XzWvhgsqY0ALZ4HJHrnZy2Dv5QgET8zGvYRdLvPv-Qi1bmUQssxmOE_iOspEhpeJkXiw4Bcezu1BxciXPtb-1cPJpDwo-mVKOaGN7r5Vno1",
-      "https://lh3.googleusercontent.com/pw/AP1GczOO86jG6HolJm36CzC8MLhsWOM4QwIkNOHd2w0bgEG3lRKCJVwaQ5TTLSRpow-D1t8TxTZcbDGEYBAbFrhHKyg4Lf6t87hwB3SDnXg1f8dTEsgFY-xC",
       "https://lh3.googleusercontent.com/pw/AP1GczOGVP2CuLlAZkLmiw_336kVQ5K1QFyE8ik5QRquIP9FaHhTd5fc6jYdoyVz7CHZhLbwyKVjLthGb9TdIvfaySXqVOL-noS2iRPnEh-4_oCSeXVwhcRf"
     ]
   },
