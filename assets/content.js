@@ -3,6 +3,9 @@
 window.SITE = {
   booksy: "https://booksy.com/pl-pl/368672_nails-by-anastasiiatsyutsyura_paznokcie_11597_katowice?do=invite",
   instagram: "https://www.instagram.com/nails_by_nasichka/",
+  // WhatsApp: номер лише цифрами в міжнародному форматі, без "+" і пробілів (напр. "380681234567").
+  // Поки порожньо — кнопки WhatsApp на сайті приховані.
+  whatsapp: "",
   phone: "+48 692 713 854",
   phoneHref: "tel:+48692713854",
   address: "Żwirki i Wigury 26/LU2, 40-063 Katowice",
@@ -311,6 +314,12 @@ window.SITE = {
       el.src = local("img/" + k + ".jpg");
     });
     document.querySelectorAll("[data-map]").forEach(f => f.src = S.map);
+    document.querySelectorAll("[data-wa]").forEach(el => {
+      if (!S.whatsapp) { el.remove(); return; }
+      el.hidden = false;
+      el.querySelectorAll("a").forEach(a => a.href = "https://wa.me/" + S.whatsapp);
+      if (el.tagName === "A") el.href = "https://wa.me/" + S.whatsapp;
+    });
     document.querySelectorAll("[data-gallery]").forEach(g => {
       const n = +g.dataset.gallery || S.photos.works.length;
       g.innerHTML = S.photos.works.slice(0, n).map((u, i) =>

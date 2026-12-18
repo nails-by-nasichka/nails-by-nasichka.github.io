@@ -49,7 +49,7 @@ nav.top .links a{text-decoration:none}.mcta{display:none}
 .day h3{margin:2px 0 16px;line-height:1.2}.dn{margin:0;font-size:14px}.day h4{margin:18px 0 6px;font-size:14px}
 .day ul,.ticks{margin:0;padding-left:18px}.day li{margin:5px 0;font-size:15px;line-height:1.45}
 .forin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.fcol h3{margin:0 0 12px}.ticks li{margin:7px 0}
-.sign p{margin:0 0 20px}.sign .call{margin:16px 0 0}
+.sign p{margin:0 0 20px}.sign .call{margin:16px 0 0}.sign .btn{margin:0 8px 8px 0}.sign .btn.wa{background:none;color:var(--ink);border:1px solid var(--ink)}
 @media(max-width:900px){.days,.forin{grid-template-columns:1fr}}
 @media(max-width:820px){nav.top .links{display:none}}
 @media(max-width:520px){[data-services] li{grid-template-columns:1fr auto}.sd{grid-row:2}}
@@ -126,6 +126,7 @@ footer{padding-bottom:96px}}
   <div class="fcol"><h3 data-t="afterH"></h3><ul class="ticks" data-t="afterList" data-list></ul></div>
   <div class="fcol sign"><h3 data-t="formatH"></h3><p data-t="formatText"></p>
     <a class="btn" data-href="instagram" target="_blank" rel="noopener" data-t="igBtn"></a>
+    <a class="btn wa" data-wa hidden target="_blank" rel="noopener">WhatsApp</a>
     <p class="call"><span data-t="callL"></span>: <a data-href="phoneHref" data-s="phone"></a></p></div>
 </div></section>
 <section id="prowadzaca" class="about"><div class="wrap aboutin">
@@ -151,11 +152,12 @@ footer{padding-bottom:96px}}
     <dl><dt data-t="addrL"></dt><dd><span data-s="address"></span><br><a data-href="mapLink" target="_blank" rel="noopener" data-t="route"></a></dd>
     <dt data-t="phoneL"></dt><dd><a data-href="phoneHref" data-s="phone"></a></dd>
     <dt data-t="igL"></dt><dd><a data-href="instagram" target="_blank" rel="noopener">@nails_by_nasichka</a></dd>
+    <dt data-wa hidden>WhatsApp</dt><dd data-wa hidden><a target="_blank" rel="noopener">WhatsApp</a></dd>
     <dt>Booksy</dt><dd><a data-href="booksy" target="_blank" rel="noopener" data-t="book"></a></dd></dl>
   </div>
   <iframe class="map" data-map loading="lazy" title="Mapa" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div></section>
 <footer><div class="wrap footin"><span>© <span data-year></span> <span data-t="foot"></span></span><span data-s="address"></span></div></footer>
-<script src="assets/content.js?v=20261218b"></script>
+<script src="assets/content.js?v=20261218c"></script>
 <!-- Cloudflare Web Analytics (без cookies) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a7efeab897154da5a66e0b7a48facc3a"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
