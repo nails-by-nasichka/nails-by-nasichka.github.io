@@ -80,10 +80,13 @@ window.SITE = {
     pl: {
       nav: ["Kurs", "Program", "Prowadząca", "Prace", "Usługi", "Kontakt"],
       book: "Umów wizytę",
-      title: "Kurs „Manicure od zera” w Katowicach — Nails by Nasichka",
+      title: "Kurs manicure od zera i gabinet podologii w Katowicach — Nails by Nasichka",
+      desc: "3-dniowy kurs manicure od zera z certyfikatem oraz gabinet manicure, pedicure i podologii przy ul. Żwirki i Wigury 26 w Katowicach. Zapisy w Booksy.",
+      ogTitle: "Kurs manicure od zera · gabinet manicure i podologii — Katowice",
+      ogDesc: "3 dni: teoria, praktyka na modelkach, egzamin i certyfikat. Manicure, pedicure i podologia: Żwirki i Wigury 26, Katowice.",
       join: "Zapisz się na kurs",
-      courseTag: "Szkolenie stacjonarne w Katowicach",
-      courseH: "Kurs „Manicure od zera”",
+      courseTag: "Kurs stylizacji paznokci dla początkujących · stacjonarnie w Katowicach",
+      courseH: "Kurs „Manicure od zera” w Katowicach",
       courseLead: "Od budowy paznokcia i sterylizacji do samodzielnej pracy na modelce egzaminacyjnej. Codziennie teoria rano i praktyka na żywych modelkach.",
       seeProgram: "Zobacz program",
       courseFacts: ["3 dni nauki", "Praktyka na modelkach codziennie", "Egzamin i certyfikat", "Zdjęcia do portfolio"],
@@ -121,7 +124,9 @@ window.SITE = {
       specEnd: "Pracuję na efekt: od trudnych przypadków (wrastające paznokcie, pęknięcia, odciski, deformacje) po idealny, zdrowy i estetyczny pedicure. Ze mną możesz mieć pewność, że Twoje stopy są w dobrych rękach.",
       worksH: "Moje prace",
       worksText: "Więcej codziennie na Instagramie",
-      servicesH: "Gabinet: usługi dla klientek",
+      servicesH: "Gabinet manicure, pedicure i podologii w Katowicach",
+      servicesIntro: "Przyjmuję w gabinecie przy ul. Żwirki i Wigury 26/LU2 w centrum Katowic. Manicure hybrydowy, japoński i klasyczny, przedłużanie i uzupełnianie paznokci żelem, pedicure hybrydowy oraz pedicure podologiczny. Pomagam przy wrastających paznokciach (także klamry Unibrace), odciskach, modzelach i pogrubionych paznokciach. Mówię po polsku i po ukraińsku.",
+      workAlt: "Stylizacja paznokci — praca Nails by Nasichka, Katowice",
       servicesNote: "Ceny w złotych. Aktualne terminy i promocje znajdziesz w Booksy.",
       cats: ["Manicure", "Pedicure", "Podologia"],
       free: "bezpłatnie", min: "min",
@@ -133,10 +138,13 @@ window.SITE = {
     ua: {
       nav: ["Курс", "Програма", "Викладач", "Роботи", "Послуги", "Контакти"],
       book: "Записатися на процедуру",
-      title: "Курс «Манікюр з нуля» в Катовіце — Nails by Nasichka",
+      title: "Курс манікюру з нуля та кабінет подології в Катовіце — Nails by Nasichka",
+      desc: "3-денний курс манікюру з нуля із сертифікатом, а також манікюр, педикюр і подологія українською в Катовіце, вул. Żwirki i Wigury 26. Запис через Booksy.",
+      ogTitle: "Курс манікюру з нуля · манікюр і подологія українською — Катовіце",
+      ogDesc: "3 дні: теорія, практика на моделях, екзамен і сертифікат. Манікюр, педикюр і подологія: Żwirki i Wigury 26, Катовіце.",
       join: "Записатися на курс",
-      courseTag: "Очне навчання в Катовіце",
-      courseH: "Курс «Манікюр з нуля»",
+      courseTag: "Навчання манікюру для початківців · очно в Катовіце",
+      courseH: "Курс «Манікюр з нуля» в Катовіце",
       courseLead: "Від будови нігтя й стерилізації до самостійної роботи на екзаменаційній моделі. Щодня зранку теорія, потім практика на живих моделях.",
       seeProgram: "Дивитися програму",
       courseFacts: ["3 дні навчання", "Практика на моделях щодня", "Екзамен і сертифікат", "Фото для портфоліо"],
@@ -174,7 +182,9 @@ window.SITE = {
       specEnd: "Я працюю на результат: від складних випадків (врослі нігті, тріщини, мозолі, деформації) до ідеального, здорового та естетичного педикюру. Зі мною ви можете бути впевнені, що ваші стопи в надійних руках.",
       worksH: "Мої роботи",
       worksText: "Більше — щодня в Instagram",
-      servicesH: "Кабінет: послуги для клієнток",
+      servicesH: "Кабінет манікюру, педикюру й подології в Катовіце",
+      servicesIntro: "Приймаю в кабінеті на вул. Żwirki i Wigury 26/LU2 у центрі Катовіце. Манікюр з гель-лаком, японський і класичний, нарощування й корекція гелем, педикюр з покриттям і подологічний педикюр. Допомагаю з врослими нігтями (зокрема скоби Unibrace), мозолями, натоптишами й потовщеними нігтями. Розмовляю українською та польською.",
+      workAlt: "Манікюр — робота Nails by Nasichka, Катовіце",
       servicesNote: "Ціни в злотих. Вільні дати й акції — у Booksy.",
       cats: ["Манікюр", "Педикюр", "Подологія"],
       free: "безкоштовно", min: "хв",
@@ -186,10 +196,13 @@ window.SITE = {
     en: {
       nav: ["Course", "Programme", "Tutor", "Work", "Services", "Contact"],
       book: "Book a visit",
-      title: "“Manicure from Scratch” course in Katowice — Nails by Nasichka",
+      title: "Manicure course for beginners & podology studio in Katowice — Nails by Nasichka",
+      desc: "A 3-day manicure course from scratch with a certificate, plus manicure, pedicure and podology at Żwirki i Wigury 26, Katowice. Book online via Booksy.",
+      ogTitle: "Manicure course for beginners · nail & podology studio — Katowice",
+      ogDesc: "3 days: theory, practice on models, exam and certificate. Manicure, pedicure and podology at Żwirki i Wigury 26, Katowice.",
       join: "Sign up for the course",
-      courseTag: "In-person training in Katowice",
-      courseH: "“Manicure from Scratch” course",
+      courseTag: "Nail course for beginners · in person in Katowice",
+      courseH: "“Manicure from Scratch” course in Katowice",
       courseLead: "From nail anatomy and sterilisation to working on your own exam model. Theory each morning, then practice on live models every day.",
       seeProgram: "See the programme",
       courseFacts: ["3 days of training", "Practice on models every day", "Exam and certificate", "Portfolio photos"],
@@ -227,7 +240,9 @@ window.SITE = {
       specEnd: "I work for results: from difficult cases (ingrown nails, cracks, corns, deformities) to a perfect, healthy and beautiful pedicure. With me, your feet are in safe hands.",
       worksH: "My work",
       worksText: "More every day on Instagram",
-      servicesH: "Studio: services for clients",
+      servicesH: "Manicure, pedicure and podology studio in Katowice",
+      servicesIntro: "I see clients in my studio at Żwirki i Wigury 26/LU2 in central Katowice. Gel polish, Japanese and classic manicure, gel extensions and refills, gel polish pedicure and medical (podology) pedicure. I help with ingrown toenails (including Unibrace braces), corns, calluses and thickened nails. I speak Polish and Ukrainian.",
+      workAlt: "Nail work by Nails by Nasichka, Katowice",
       servicesNote: "Prices in PLN. Free slots and offers are on Booksy.",
       cats: ["Manicure", "Pedicure", "Podology"],
       free: "free", min: "min",
@@ -275,8 +290,9 @@ window.SITE = {
         `<button type="button" role="tab" aria-selected="${k === cat}" data-cat="${k}">${esc(T.cats[i])}</button>`).join("");
     });
     document.querySelectorAll("[data-services]").forEach(ul => {
-      ul.innerHTML = S.services[cat].map(r =>
-        `<li><span class="sn">${esc(r[li])}</span><span class="sd">${r[3]} ${esc(T.min)}</span><span class="sp">${r[4] ? r[4] + " zł" : esc(T.free)}</span></li>`).join("");
+      // Усі категорії в HTML (щоб Google бачив і педикюр, і подологію), неактивні приховані.
+      ul.innerHTML = ["mani", "pedi", "podo"].map(k => S.services[k].map(r =>
+        `<li data-c="${k}"${k === cat ? "" : " hidden"}><span class="sn">${esc(r[li])}</span><span class="sd">${r[3]} ${esc(T.min)}</span><span class="sp">${r[4] ? r[4] + " zł" : esc(T.free)}</span></li>`).join("")).join("");
     });
   }
 
@@ -323,7 +339,7 @@ window.SITE = {
     document.querySelectorAll("[data-gallery]").forEach(g => {
       const n = +g.dataset.gallery || S.photos.works.length;
       g.innerHTML = S.photos.works.slice(0, n).map((u, i) =>
-        `<figure><img loading="lazy" src="${esc(local(workFile(i)))}" data-fb="${esc(img(u, 800))}" alt="Nails by Nasichka — ${i + 1}"></figure>`).join("");
+        `<figure><img loading="lazy" src="${esc(local(workFile(i)))}" data-fb="${esc(img(u, 800))}" alt="${esc((S.t[lang].workAlt || "Nails by Nasichka") + " (" + (i + 1) + ")")}"></figure>`).join("");
     });
   }
 
