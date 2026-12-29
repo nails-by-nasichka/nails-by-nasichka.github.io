@@ -34,8 +34,8 @@ body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased}img{display:blo
 a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
-.langs{display:flex;gap:2px}.langs button{background:none;border:0;padding:8px 7px;min-height:40px;font-size:13px;opacity:.55}
-.langs button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.langs{display:flex;gap:2px}.langs a{display:inline-flex;align-items:center;padding:8px 7px;min-height:40px;font-size:13px;opacity:.55;text-decoration:none}
+.langs a[aria-current=page]{opacity:1;text-decoration:underline;text-underline-offset:4px}
 [data-services]{list-style:none;margin:0;padding:0}
 .alh{margin:22px 0 12px;font-weight:600}.aend{margin:20px 0 0}.alh:empty,.aend:empty{display:none}
 .spec{max-width:760px;margin:0 0 36px}.spec p{margin:0 0 14px}.spec .ticks{margin:0 0 16px}.services .note{margin:0 0 18px}
@@ -111,7 +111,7 @@ footer{padding-bottom:96px}}
 <nav class="top"><div class="wrap navin">
   <a class="logo" href="#top">Nails <i>by</i> Nasichka</a>
   <div class="links"><a href="#program" data-t="nav.1">Program</a><a href="#prowadzaca" data-t="nav.2">Prowadząca</a><a href="#prace" data-t="nav.3">Prace</a><a href="#uslugi" data-t="nav.4">Usługi</a><a href="#kontakt" data-t="nav.5">Kontakt</a></div>
-  <div class="langs" aria-label="Język"><button data-lang="pl" aria-pressed="true">PL</button><button data-lang="ua" aria-pressed="false">UA</button><button data-lang="en" aria-pressed="false">EN</button></div>
+  <div class="langs" aria-label="Język"><a data-lang="pl" hreflang="pl" lang="pl" href="/" aria-current="page">PL</a><a data-lang="ua" hreflang="uk" lang="uk" href="/ua/">UA</a><a data-lang="en" hreflang="en" lang="en" href="/en/">EN</a></div>
   <a class="btn book" href="#zapis" data-t="join">Zapisz się na kurs</a>
 </div></nav>
 <a class="btn mcta" href="#zapis" data-t="join" style="">Zapisz się na kurs</a>
@@ -166,7 +166,7 @@ footer{padding-bottom:96px}}
   <iframe class="map" data-map="" loading="lazy" title="Mapa" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%C5%BBwirki+i+Wigury+26,+40-063+Katowice&amp;output=embed"></iframe>
 </div></section>
 <footer><div class="wrap footin"><span>© <span data-year="">2026</span> <span data-t="foot">Nails by Anastasiia Tsyutsyura</span></span><span data-s="address">Żwirki i Wigury 26/LU2, 40-063 Katowice</span></div></footer>
-<script src="assets/content.js?v=bda71a3d"></script>
+<script src="assets/content.js?v=2e8bb960"></script>
 <!-- Cloudflare Web Analytics (без cookies) --><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;a7efeab897154da5a66e0b7a48facc3a&quot;}"></script><!-- End Cloudflare Web Analytics -->
 
 </body></html>

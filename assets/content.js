@@ -315,7 +315,7 @@ window.SITE = {
       else if (Array.isArray(v) && el.dataset.paras !== undefined) el.innerHTML = v.map(x => `<p>${esc(x)}</p>`).join("");
       else if (v != null) el.textContent = v;
     });
-    document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+    document.querySelectorAll("[data-lang]").forEach(b => b.dataset.lang === lang ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
     renderServices();
     renderProgram();
   }
@@ -346,6 +346,8 @@ window.SITE = {
   document.addEventListener("click", e => {
     const l = e.target.closest("[data-lang]");
     if (l) {
+      // Мови — звичайні посилання (щоб Google знаходив /ua/ і /en/); тут лише запам'ятовуємо вибір і зберігаємо #розділ.
+      e.preventDefault();
       try { localStorage.setItem("lang", l.dataset.lang); } catch (x) {}
       if (l.dataset.lang !== page) location.href = new URL(PAGES[l.dataset.lang], base).href + location.hash;
     }
